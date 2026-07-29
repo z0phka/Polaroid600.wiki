@@ -1,19 +1,25 @@
 This wiki serves as the guide for using and configuring the Polaroid600 mod. The current version of the wiki was made for the 26.2-1.0.0 of the mod.
 
 # Usage
-This section of the wiki is aimed at players of the mod.
+This section of the wiki is aimed at the players of the mod.
 
 ## Cameras
 The mod features 5 different cameras (with 3 more planned in the future). These are based on real-life Polaroid cameras, and - based on the properties of their real-life counterparts - offer different features.
 
 |Icon|Name|Focus|Flash|Double Exposure|Selfie Mirror|Film Format|
 |----|----|-----|-----|---------------|-------------|-----------|
-|![Polaroid 636](https://i.ibb.co/tpZZV51G/image.png)|Polaroid 636|Fixed-focus|Yes|No|No|600|
+|![Polaroid 635](https://i.ibb.co/tpZZV51G/image.png)|Polaroid 635|Fixed-focus|Yes|No|No|600|
 |![Polaroid 660 AF](https://i.ibb.co/wrKCgzKc/image.png)|Polaroid 660 AF|Toggleable AF|Yes|No|No|600|
 |![Polaroid Spectra](https://i.ibb.co/PZ0nq8L4/image.png)|Polaroid Spectra|Toggleable AF|Yes|No|No|1200|
 |![Polaroid Now](https://i.ibb.co/Xrj8LxqF/image.png)|Polaroid Now|Toggleable AF|Yes|Yes|No|600|
 |![Polaroid Go](https://i.ibb.co/xtkPzFzx/image.png)|Polaroid Go|Toggleable AF|Yes|No|Yes|Go|
 
+### Taking a Photo
+To take a photo, the camera must be filled with film. The way this works depends on the Film Mode configuration option, which is set to CARTRIDGE by default. To use a camera, you have to get at least one of the film items and "place it" on top of the Film Cartridge item in your inventory, just like you would with a Bundle in vanilla Minecraft. This places the cartridge with the film. A single cartridge can take 8 film items. No film mixing is allowed, so all of the film items must be the same type.
+
+After that, you can, in similar fashion, place the cartridge on top of one of the camera items, which places the cartridge into the camera. The camera must be empty - i.e. can not contain any other cartridge. You can remove an empty cartridge from the camera by right-clicking with the camera on an empty slot in your inventory - again similar to how bundles work. If you insert a cartridge with 8 film items into a camera, you will also get a random Darkslide item. Once the camera is loaded, you can adjust the camera settings, as described in the sections below, or you can take a photo using the "Use Item/Interact" button - typically a right mouse button click.
+
+In the case Film Mode is set to DIRECT, the cartridge step is skipped, and instead you put the film directly into the camera, again similar to how bundles work.
 
 ### Focus
 The mod applies a DOF shader to all taken photos, before sending them for further image processing. This DOF shader is vaguely based on real-life optics properties, and because of that, the distance of the focus point affects the look of the image. Fixed-point cameras, or cameras with turned-off autofocus, have their focus point about 0.66 blocks away - good enough to take a selfie or a portrait, not good for landscape photos. Autofocus makes the camera use the centre of the taken image as the focus point. Autofocus is controlled using the "Autofocus Toggle" keybind (by default '*').
@@ -57,15 +63,26 @@ The selfie mirror that some cameras have gives a real-time preview of what the c
 
 ## Crafting
 ### Cameras
+The crafting recipe complexity of the cameras generally rises with the functions they offer, with the simplest one being the Polaroid 635. However, the key materials pretty much all cameras use are Resin Bricks, Spyglass, Glass Pane, Copper Ingot, Redstone Lamp and Stone Button.
+![Polaroid 635 Crafting Recipe](https://i.postimg.cc/9fh0zhR8/635-recipe.png)![Polaroid 660 Crafting Recipe](https://i.postimg.cc/s2rx1rQm/660-recipe.png)
+![Polaroid Now Crafting Recipe](https://i.postimg.cc/q7TqgThj/now-recipe.png)![Polaroid Go Crafting Recipe](https://i.postimg.cc/GpCt9C8M/go-recipe.png)
+![Polaroid Spectra Crafting Recipe](https://i.postimg.cc/cJSC6Sgk/spectra-recipe.png)
 
 ### Film
 
 ## Photos
+Upon ejection, photos take some time to fully develop. The photo will gradually shift from solid blue through darker blue with visible image outlines to a full clear image. This by default takes 1200 ticks (so a minute).
+
+During the earliest moments (by default first 400 ticks), it is important to shield the developing photo from the sunlight, otherwise the image can get damaged - solarized, resulting in a bright white appearance. Solarization can happen, when holding the developing photo in your hands, during the day and clear weather with no blocks above your head - basically, whenever Vanilla monsters can burn from the sunlight.
+
+You can see your photo either directly in your hands or by using the item to open the UI screen to inspect it. Photos can also be placed on solid walls into a 5x5 grid.
+
+Renaming the photo item on an anvil makes the name of the item appear on the chin of the photo - similar to how people write on real Polaroid photos.
 
 ## Tripod
 
 # Configuration
-This section of the wiki is aimed at the people who configure the mod.
+This section of the wiki is aimed at the people who configure or troubleshoot the mod.
 
 ## Client Config
 
@@ -76,3 +93,8 @@ This section of the wiki is aimed at the people who configure the mod.
 ## Compatibility
 
 ## Planned Features
+Currently planned features include:
+* new cameras - namely the Polaroid I-2 (with manual aperture controls), the Polaroid SX-70 and the Polaroid 20x24.
+* viewfinder mechanic
+* better effects
+* attempt at making it slightly more compatible with shaders
