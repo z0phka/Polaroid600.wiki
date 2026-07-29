@@ -65,12 +65,49 @@ The selfie mirror that some cameras have gives a real-time preview of what the c
 ### Cameras
 The crafting recipe complexity of the cameras generally rises with the functions they offer, with the simplest one being the Polaroid 635. However, the key materials pretty much all cameras use are Resin Bricks, Spyglass, Glass Pane, Copper Ingot, Redstone Lamp and Stone Button.
 
-![Polaroid 635 Crafting Recipe](https://i.postimg.cc/9fh0zhR8/635-recipe.png)![Polaroid 660 Crafting Recipe](https://i.postimg.cc/s2rx1rQm/660-recipe.png)
-![Polaroid Now Crafting Recipe](https://i.postimg.cc/q7TqgThj/now-recipe.png)![Polaroid Go Crafting Recipe](https://i.postimg.cc/GpCt9C8M/go-recipe.png)
-![Polaroid Spectra Crafting Recipe](https://i.postimg.cc/cJSC6Sgk/spectra-recipe.png)
+| | |
+|-|-|
+|![Polaroid 635 Crafting Recipe](https://i.postimg.cc/9fh0zhR8/635-recipe.png)|![Polaroid 660 Crafting Recipe](https://i.postimg.cc/s2rx1rQm/660-recipe.png)|
+|![Polaroid Now Crafting Recipe](https://i.postimg.cc/q7TqgThj/now-recipe.png)|![Polaroid Go Crafting Recipe](https://i.postimg.cc/GpCt9C8M/go-recipe.png)|
+|![Polaroid Spectra Crafting Recipe](https://i.postimg.cc/cJSC6Sgk/spectra-recipe.png)| |
+
 
 ### Film
 Prismarine crystals act as an analogue to silver halide crystals in real life, so they are an integral part of all film crafting recipes. The first required component is the light-sensitive layers. There are 4 types of light-sensitive layers: the red, green or blue light-sensitive layers, which are needed for colour film and the all-light-sensitive layer, which is required for monochromatic film, like black-and-white film.
+
+|![Light Sensitive Later Recipe](https://i.postimg.cc/7h79SRyL/light-layer.png)|![Blue Light Sensitive Later Recipe](https://i.postimg.cc/rsWj5HLK/blue-layer.png)|
+|-|-|
+|Light Senstive Layer| Blue Light Sensitive Layer|
+
+|![Green Light Sensitive Later Recipe](https://i.postimg.cc/sxSm5LR1/green-layer.png)|![Red Light Sensitive Later Recipe](https://i.postimg.cc/V624r82f/red-layer.png)|
+|-|-|
+|Green Light Sensitive Layer| Red Light Sensitive Layer|
+
+These are then used to craft either color or black-and-white negatives.
+
+|![B&W Negative Recipe](https://i.postimg.cc/brbg15jy/bw-negative.png)|![Color Negative Recipe](https://i.postimg.cc/pr8CKStV/color-negative.png)|
+|-|-|
+|B&W Negative|Color Negative|
+
+The other main film component is the reagent pod, which again comes in color and black-and-white variants.
+
+|![B&W Reagent Recipe](https://i.postimg.cc/mkMj7nGb/bw-reagent.png)|![Color Reagent Recipe](https://i.postimg.cc/NFTDRnwQ/color-reagent.png)|
+|-|-|
+|B&W Reagent|Color Reagent|
+
+By combining them with a glass pane and potentially other items, you get different film types. Specifically, while the color negative and color reagent and B&W negative and B&W reagent pairs give the obvious color and B&W film, combining B&W negative with colour reagent gives you blue film. By adding yellow or red dye into the recipe, you can get green and purple films.
+
+|![B&W Film Recipe](https://i.postimg.cc/qqnw2Fd4/bw-film.png)|![Color Film Recipe](https://i.postimg.cc/KjLftWyF/color-film.png)|
+|-|-|
+|B&W Film|Color Film|
+
+|![Blue Film Recipe](https://i.postimg.cc/7h79SRyk/blue-film.png)|![Green Film Recipe](https://i.postimg.cc/j2Ncy1rV/green-film.png)|
+|-|-|
+|Blue Film|Green Film|
+
+|![Purple Film Recipe](https://i.postimg.cc/d3d6GfKc/purple-film.png)|
+|-|
+|Purple Film|
 
 
 
