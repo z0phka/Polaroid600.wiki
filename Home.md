@@ -26,14 +26,19 @@ The mod applies a DOF shader to all taken photos, before sending them for furthe
 All currently added cameras have the ability to make a flash when taking a photo. This light is purely client-side, so similar to dynamic lights in other mods, it does not affect the world in any way, just the rendering. Flash is controlled using the "Flash Toggle" keybind (by default '9' on numeric keyboard).
 
 ### Exposure Adjustment
+You can increase or decrease the brightness of the photos using the exposure adjustment keybinds (by default '+' and '-'). The exposure adjustment values range from -4 to 4.
+
+|-4|-2|0|2|4|
+|--|--|-|-|-|
+|![Sun with exposure -4](https://i.ibb.co/bMs7ctJ4/s-4.png)|![Sun with exposure -2](https://i.ibb.co/b5YtDFTK/s-2.png)|![Sun with exposure 0](https://i.ibb.co/k6c1tL8y/s0.png)|![Sun with exposure 2](https://i.ibb.co/pvP1mH7n/s2.png)|![Sun with exposure 4](https://i.ibb.co/Rk9ZKmsJ/s4.png)|
+|![Villager with exposure -4](https://i.ibb.co/Dg5pynkx/v-4.png)|![Villager with exposure -2](https://i.ibb.co/cSQwg56T/v-2.png)|![Villager with exposure 0](https://i.ibb.co/4wNWfWyY/v0.png)|![Villager with exposure 2](https://i.ibb.co/5gzVRyPr/v2.png)|![Villager with exposure 4](https://i.ibb.co/0V8Js5Q5/v4.png)|
+|![Cave with exposure -4](https://i.ibb.co/dsTCqs5C/c-4.png)|![Cave with exposure -2](https://i.ibb.co/8LFQBnSg/c-2.png)|![Cave with exposure 0](https://i.ibb.co/7tG35BbW/c0.png)|![Cave with exposure 2](https://i.ibb.co/84Th3hCN/c2.png)|![Cave with exposure 4](https://i.ibb.co/8gMFJn1Z/c4.png)|
+
 
 ### Double Exposure
 Double exposure allows you to blend two different images on one photo. This is done by enabling the double exposure mode on a compatible camera using the "Double Exposure Toggle" keybind (by default '/'). Since the first exposure is saved on the server side, different players can take each of the exposures. The double exposure mode automatically turns off after taking the second exposure.
 
 ![Double Exposure Example](https://i.ibb.co/tVtjcdd/image.png)
-
-
-### Image Processing
 
 ### Selfie Mode
 
