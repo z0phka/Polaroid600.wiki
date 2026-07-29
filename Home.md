@@ -12,7 +12,7 @@ The mod features 5 different cameras (with 3 more planned in the future). These 
 |![Polaroid 660 AF](https://i.ibb.co/wrKCgzKc/image.png)|Polaroid 660 AF|Toggleable AF|Yes|No|No|600|
 |![Polaroid Spectra](https://i.ibb.co/PZ0nq8L4/image.png)|Polaroid Spectra|Toggleable AF|Yes|No|No|1200|
 |![Polaroid Now](https://i.ibb.co/Xrj8LxqF/image.png)|Polaroid Now|Toggleable AF|Yes|Yes|No|600|
-|![Polaroid Go](https://i.ibb.co/xtkPzFzx/image.png)|Polaroid Go|Toggleable AF|Yes|No|Yes|Go|
+|![Polaroid Go](https://i.ibb.co/xtkPzFzx/image.png)|Polaroid Go|Fixed-focus|Yes|Yes|Yes|Go|
 
 ### Taking a Photo
 To take a photo, the camera must be filled with film. The way this works depends on the Film Mode configuration option, which is set to CARTRIDGE by default. To use a camera, you have to get at least one of the film items and "place it" on top of the Film Cartridge item in your inventory, just like you would with a Bundle in vanilla Minecraft. This places the cartridge with the film. A single cartridge can take 8 film items. No film mixing is allowed, so all of the film items must be the same type.
@@ -429,4 +429,4 @@ Currently planned features include:
 * better effects
 * attempting to fix the shader issue with the overlays, as unlike the whole DOF issue that seems possible
 * attempt to fix the DOF issue even though it seems less possible
-* also fix the Go having AF and not DE instead of having DE and not AF
+* also fix the Go having AF
