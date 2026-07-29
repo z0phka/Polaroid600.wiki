@@ -429,3 +429,4 @@ Currently planned features include:
 * better effects
 * attempting to fix the shader issue with the overlays, as unlike the whole DOF issue that seems possible
 * attempt to fix the DOF issue even though it seems less possible
+* also fix the Go having AF and not DE instead of having DE and not AF
