@@ -158,6 +158,64 @@ Lastly, a camera on a tripod can be controlled using a redstone signal, specific
 This section of the wiki is aimed at the people who configure or troubleshoot the mod.
 
 ## Client Config
+By default the client config looks like this:
+```toml
+[general]
+	[selfieMirror]
+	#Whether the rendering of selfie mirrors should be allowed. Decreases performance a bit. Causes unexpected graphical issues with some rendering mods. If you use Sodium or shaders, you almost certainly want this to be FALSE!
+	selfieMirrorAllowed = true
+	#The resolution of the selfie mirror texture.
+	# Default: 64
+	# Range: 1 ~ 2048
+	selfieMirrorResolution = 64
+	#How many render ticks between selfie mirror updates.
+	# Default: 20
+	# Range: 1 ~ 20000
+	selfieMirrorUpdatePeriod = 20
+
+[photo]
+	#Whether should use a non-vanilla marker font for the text on photos.
+	customMarkerFont = true
+	#Whether should the blue opacifier overlay be rendered. Some shaders have issues with it, so in such a case set to FALSE.
+	opacifierOverlay = true
+	#Whether should the white solarization overlay be rendered. Some shaders have issues with it, so in such a case set to FALSE.
+	solarizationOverlay = true
+
+[misc]
+	#Whether should be darkslides available in the creative tab.
+	darkslidesInCreativeTab = true
+	#Whether cameras should eject darkslides when in creative mode.
+	darkslidesInCreativeMode = true
+
+[flash]
+	#The range of a camera flash in blocks.
+	# Default: 6.0
+	# Range: 0.0 ~ 16.0
+	flashRange = 6.0
+	#The strength of a camera flash in blocks.
+	# Default: 15.0
+	# Range: 0.0 ~ 15.0
+	flashStrength = 15.0
+	#Whether camera flash should be used.
+	flashEnabled = true
+```
+
+Most of these options are pretty self-explanatory, so this section just quickly goes through them.
+
+### Selfie Mirror
+Selfie mirrors, while useful, can be demanding on performance and are especially fragile when it comes to compatibility with mods like Sodium or Iris. Specifically, in the case of Sodium, they cause occasional level flickering and in the case of Iris outright break some shaders, especially those that rely on storing previous frames for effects like TAA. Hence, if you use any such mod, it is very recommended that you disable selfie mirrors using `selfieMirrorAllowed`. If you leave them on, you can customise their resolution and update rate using `selfieMirrorResolution` and `selfieMirrorUpdatePeriod`.
+
+### Photos
+
+The mod makes use of the "Permanent Marker" font by Font Diner for the text on photo chins. However, you can turn this off by disabling `customMarkerFont`, making the game use the Vanilla Minecraft font instead.
+
+Similar to the selfie mirrors, some shaders might have issues with the blue and white opacifier and solarization overlays, even though most shaders seem to work fine with them. For that reason, you can disable their rendering using `opacifierOverlay` and `solarizationOverlay`.
+
+### Misc
+Darkslides might be somewhat annoying in the creative mod by cluttering the creative mode tab or your inventory, so for this reason you can disable them by `darkslidesInCreativeTab` and `darkslidesInCreativeMode`. The reason why `darkslidesInCreativeMode` is in the client config is the fact that Mojang considers creative mode to be a sort of more trusted level, so creative mode inventory changes are decided on the client side.
+
+### Flash
+The camera flash is the one feature with an explicit patch for Sodium and Iris right in the mod. Still, some other mods could have an issue with it, os for that reason, you can disable the flash feature using `flashEnabled`. You can also customise the brightness of the flash at the position of the camera and the range it reaches using `flashStrength` and `flashRange`, though keep in mind that, unlike vanilla Minecraft lighting, the flash uses the inverse-square law.
 
 ## Server Config
 
