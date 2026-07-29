@@ -1,4 +1,4 @@
-This wiki serves as the guide for using and configuring the Polaroid600 mod. The current version of the wiki was made for the 26.2-1.0.0 of the mod.
+This wiki serves as the guide for using and configuring the Polaroid600 mod. The current version of the wiki was made for version 1.0.0+26.2 of the mod.
 
 # Usage
 This section of the wiki is aimed at the players of the mod.
