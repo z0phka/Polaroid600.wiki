@@ -158,7 +158,7 @@ Lastly, a camera on a tripod can be controlled using a redstone signal, specific
 This section of the wiki is aimed at the people who configure or troubleshoot the mod.
 
 ## Client Config
-By default the client config looks like this:
+By default, the client config looks like this:
 ```toml
 [general]
 	[selfieMirror]
@@ -218,6 +218,43 @@ Darkslides might be somewhat annoying in the creative mod by cluttering the crea
 The camera flash is the one feature with an explicit patch for Sodium and Iris right in the mod. Still, some other mods could have an issue with it, os for that reason, you can disable the flash feature using `flashEnabled`. You can also customise the brightness of the flash at the position of the camera and the range it reaches using `flashStrength` and `flashRange`, though keep in mind that, unlike vanilla Minecraft lighting, the flash uses the inverse-square law.
 
 ## Server Config
+By default, the server config looks like this:
+```toml
+[film]
+	#The amount of time in ticks it takes for a photo to develop.
+	# Default: 1200
+	# Range: > 0
+	developmentTime = 1200
+	#The amount of time in ticks after ejection, during which the photo is susceptible to sun damage
+	# Default: 400
+	# Range: > 0
+	solarizationTime = 400
+	#Whether solarization should be enabled.
+	solarizationEnabled = true
+	#For how many ticks can the photo be under the sun, before solarization effects are visible. Should be less than Solarization Time
+	# Default: 100
+	# Range: > 0
+	solarizationGraceAmount = 100
+
+[camera]
+	#Whether should cameras directly accept film like a bundle, or they should accept only cartridges filled with film
+	#Allowed Values: DIRECT, CARTRIDGE
+	filmMode = "CARTRIDGE"
+	#Whether redstone interactions with a tripod should be enabled.
+	redstone = true
+	#How many ticks should a cooldown for a camera after taking a photo take.
+	# Default: 60
+	# Range: > 0
+	cameraCooldown = 60
+	#Whether darkslides should be ejected when filing camera with a full cartridge. Requires Camera Film Mode to be set to CARTRIDGE
+	darkslideEjection = true
+```
+
+### Film
+This section allows you to modify the duration of the development time (`developmentTime`) and the time during which the photo can be solarized (`solarizationTime`). Setting these to 0 disables development and solarization, though for disabling solarization it is preferable to use `solarizationEnabled`. You can also alter the amount of solarization that gets ignored using `solarizationGraceAmount` - if the photo has been solarized for at most `solarizationGraceAmount` number of ticks, the photo is not affected.
+
+### Camera
+Most of these are useful mainly for multiplayer servers. You can disable darkslides for all players no matter their creative mod using the `solarizationGraceAmount` config option. You can disable redstone interactions with the tripod using `redstone` and the camera cooldown after taking a photo using `cameraCooldown`. The most interesting option is `filmMode`, which was explained in the [Taking a Photo](Taking a Photo) section.
 
 ## Resource Packs/Data Packs
 
