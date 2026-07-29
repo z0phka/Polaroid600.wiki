@@ -257,6 +257,61 @@ This section allows you to modify the duration of the development time (`develop
 Most of these are useful mainly for multiplayer servers. You can disable darkslides for all players no matter their creative mod using the `solarizationGraceAmount` config option. You can disable redstone interactions with the tripod using `redstone` and the camera cooldown after taking a photo using `cameraCooldown`. The most interesting option is `filmMode`, which was explained in the [Taking a Photo](https://github.com/z0phka/Polaroid600/wiki#taking-a-photo) section.
 
 ## Resource Packs/Data Packs
+The mod is technically data-driven, and you can use resource packs to alter the camera effects and data packs to alter the darkslides. This section serves as an example or quick showcase of how these work - it is not a full guide.
+
+### Film Effects
+Film effects are described using .json files in resource packs, specifically in `assets/polaroid600/film/`. The json file names in this directory correspond to the identifiers of the film items - for example `film_600` for the color film. Here is what `film_600.json` looks like:
+
+```json
+{
+  "format" : "600",
+  "transformations" : [
+    {
+      "type" : "polaroid600:grain",
+      "strength" : 0.015625
+    },
+    {
+      "type" : "polaroid600:aberration",
+      "xScaleRed" : 8,
+      "yScaleRed" : 8,
+      "xScaleGreen" : 4,
+      "yScaleGreen" : 4,
+      "red" : 1,
+      "green" : 0.5
+    },
+    {
+      "type" : "polaroid600:linear_color",
+      "red" : 1.05,
+      "green" : 1.03,
+      "blue" : 0.93
+    },
+    {
+      "type" : "polaroid600:power_color",
+      "red" : 1.625,
+      "green" : 1.625,
+      "blue" : 1.625
+    },
+    {
+      "type" : "polaroid600:halation"
+    },
+    {
+      "type" : "polaroid600:quantization",
+      "red" : 48,
+      "green" : 32,
+      "blue" : 16
+    },
+    {
+      "type" : "polaroid600:vignette",
+      "strength" : 0.2
+    }
+  ]
+}
+```
+
+The effects are described as a list/array of transformations applied to the image. The `format` field does not do anything right now, so you can keep it "600". The transformations correspond to the entries in [ModFilmTransfomations.java](https://github.com/z0phka/Polaroid600/blob/main/src/main/java/net/sophka/polaroid/init/ModFilmTransformations.java) and are applied in sequence. You should be able to add a new film type just by registering a new item and then creating a new json file, though that is more of mod creation than resource pack creation.
+
+### Darkslides
+
 
 ## Compatibility
 
