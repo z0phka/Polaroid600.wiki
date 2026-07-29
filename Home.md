@@ -151,6 +151,8 @@ Since not everyone always has friends nearby to take a photo and not everyone li
 
 Specifically, right-clicking on the front part of the camera without crouching serves as an immediate trigger for the camera, basically the same thing as when you use the camera directly in your hands. Right-clicking while crouching starts the 10-second timer. The camera naturally shoots with the settings you set it to before shooting and acts the same way as when shooting normally - so keep in mind that double exposure does turn off after ejecting the photo. However, camera can take a photo only when there is no ejected photo. After taking a photo, the ejected photo appears in the ejection slot. You have to pick it up first by right-clicking on the camera, before you can take another photo.
 
+To turn the tripod, click on the part of the tripod under the camera, basically the tripod head - the part with the lever - but not on the camera. This makes the camera look in the same direction (in terms of yaw) as you were during clicking.
+
 Lastly, a camera on a tripod can be controlled using a redstone signal, specifically the rising edge of the signal.
 
 
@@ -311,13 +313,119 @@ Film effects are described using .json files in resource packs, specifically in 
 The effects are described as a list/array of transformations applied to the image. The `format` field does not do anything right now, so you can keep it "600". The transformations correspond to the entries in [ModFilmTransfomations.java](https://github.com/z0phka/Polaroid600/blob/main/src/main/java/net/sophka/polaroid/init/ModFilmTransformations.java) and are applied in sequence. You should be able to add a new film type just by registering a new item and then creating a new json file, though that is more of mod creation than resource pack creation.
 
 ### Darkslides
+Darkslides are described using .json files in data packs, specifically in `data/polaroid600/darkslides/`. Each darkslide belongs to some darkslide series - like the "Creative Briefs" and "Instant Shooting Tips" series in real life. Each series corresponds to a json file in the directory. Here is an example of `creative_briefs.json`:
 
+```json
+{
+  "name" : "Creative Briefs",
+  "darkslides" : [
+    {
+      "id" : "8_wishes",
+      "text" : "Here are 8 wishes.\nUse them wisely."
+    },
+    {
+      "id" : "keep_your_friends",
+      "text" : "Keep your friends\nclose, and your\nPolaroid film\nin the fridge."
+    },
+    {
+      "id" : "take_a_picture",
+      "text" : "Take a picture.\nIt'll last longer."
+    },
+    {
+      "id" : "force_to_be_reckoned",
+      "text" : "A force to be\nreckoned with."
+    },
+    {
+      "id" : "wish_you_were_here",
+      "text" : "Wish you\nwere here."
+    },
+    {
+      "id" : "off_the_path",
+      "text" : "Off the\nbeaten path."
+    },
+    {
+      "id" : "all_that_glitters",
+      "text" : "All that\nglitters."
+    },
+    {
+      "id" : "butter_to_my_jelly",
+      "text" : "The peanut\nbutter to my jelly."
+    },
+    {
+      "id" : "what_happens",
+      "text" : "What happens\nin Vegas."
+    },
+    {
+      "id" : "to_be_there",
+      "text" : "You had\nto be there."
+    },
+    {
+      "id" : "the_hunt",
+      "text" : "The hunt\nfor Bigfoot."
+    },
+    {
+      "id" : "when_life_gives_you",
+      "text" : "When life gives\nyou lemons."
+    },
+    {
+      "id" : "how_you_do_it",
+      "text" : "It ain't what\nyou do, it's how\nyou do it."
+    },
+    {
+      "id" : "love_me_tender",
+      "text" : "Love me\ntender."
+    },
+    {
+      "id" : "phasers_to_stun",
+      "text" : "Set phasers\nto stun!"
+    },
+    {
+      "id" : "what_i_want_to_be",
+      "text" : "What I want to be\nwhen I grow up."
+    },
+    {
+      "id" : "the_incredible_adventures",
+      "text" : "The incredible\nadventures of..."
+    },
+    {
+      "id" : "dream_on",
+      "text" : "Dream on."
+    },
+    {
+      "id" : "working_class",
+      "text" : "Working class\nheroes."
+    },
+    {
+      "id" : "welcome_to",
+      "text" : "Welcome to\nparadise."
+    }
+  ]
+}
+```
+
+Each series has a `name` and a list of `darkslides`. Each darkslide has an `id` and `text` or an `image`, depending on the optional `type` value. `type` can be either `"with_image"` or `"text_only"`, with the latter being the default value. The name and text are not localized, so you have to write them as localized text in the language you want. Since all darkslides are just a single `polaroid600:darkslide` item with `polaroid600:darkslide` data component, adding a json file is enough for a darkslide series and entries to be recognised. They will be automatically randomly used during darkslide ejection and added into the creative mode tab, if the client did not disable that in their client config.
 
 ## Compatibility
+The mod is generally compatible with most mods, but as was written in previous questions, mods that alter rendering might cause issues. The most common such mods are Sodium and Iris.
+
+### Sodium
+The main source of incompatibility comes with the selfie mirror, which, presumably due to async culling or some other async feature, causes the world to randomly flicker. Hence, the simple solution is disabling the selfie mirror feature when using Sodium. The rest of the mod should work fine.
+
+### Iris
+Since Iris requires Sodium, the selfie mirror issues also apply (though even to a larger degree as it comes with its own selfie mirror issues in the case of some shader packs). Iris, by using its own shader pipeline, also overrides my DOF effects, so no DOF effects are applied by the mod, only the other post-processing effects, so all cameras shoot the same when it comes to focus. Other restrictions depend on chosen shader packs. This table does not give any guarantees, but shows my results with testing some shader packs:
+
+|Name|Working|Notes|
+|-|-|-|
+|BSL Shaders|Yes| |
+|Bliss Shaders|Partially|The pacifier and solarization overlays are rendered as solid, so you can not see the photo until it is developed nor when it is solarized, slight flicker when taking a photo|
+|Complementary Reimagined|Yes| |
+|MakeUp - UltraFast|Almost Yes| Taking a photo slightly pollutes the previous frames buffer, causing a slight graphical glitch|
+|Photon Shaders|Partially|The pacifier and solarization overlays are rendered as solid, so you can not see the photo until it is developed nor when it is solarized, slight flicker when taking a photo|
 
 ## Planned Features
 Currently planned features include:
 * new cameras - namely the Polaroid I-2 (with manual aperture controls), the Polaroid SX-70 and the Polaroid 20x24.
 * viewfinder mechanic
 * better effects
-* attempt at making it slightly more compatible with shaders
+* attempting to fix the shader issue with the overlays, as unlike the whole DOF issue that seems possible
+* attempt to fix the DOF issue even though it seems less possible
