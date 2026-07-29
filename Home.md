@@ -64,11 +64,15 @@ The selfie mirror that some cameras have gives a real-time preview of what the c
 ## Crafting
 ### Cameras
 The crafting recipe complexity of the cameras generally rises with the functions they offer, with the simplest one being the Polaroid 635. However, the key materials pretty much all cameras use are Resin Bricks, Spyglass, Glass Pane, Copper Ingot, Redstone Lamp and Stone Button.
+
 ![Polaroid 635 Crafting Recipe](https://i.postimg.cc/9fh0zhR8/635-recipe.png)![Polaroid 660 Crafting Recipe](https://i.postimg.cc/s2rx1rQm/660-recipe.png)
 ![Polaroid Now Crafting Recipe](https://i.postimg.cc/q7TqgThj/now-recipe.png)![Polaroid Go Crafting Recipe](https://i.postimg.cc/GpCt9C8M/go-recipe.png)
 ![Polaroid Spectra Crafting Recipe](https://i.postimg.cc/cJSC6Sgk/spectra-recipe.png)
 
 ### Film
+Prismarine crystals act as an analogue to silver halide crystals in real life, so they are an integral part of all film crafting recipes. The first required component is the light-sensitive layers. There are 4 types of light-sensitive layers: the red, green or blue light-sensitive layers, which are needed for colour film and the all-light-sensitive layer, which is required for monochromatic film, like black-and-white film.
+
+
 
 ## Photos
 Upon ejection, photos take some time to fully develop. The photo will gradually shift from solid blue through darker blue with visible image outlines to a full clear image. This by default takes 1200 ticks (so a minute).
