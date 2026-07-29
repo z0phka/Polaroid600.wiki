@@ -24,9 +24,9 @@ In the case Film Mode is set to DIRECT, the cartridge step is skipped, and inste
 ### Focus
 The mod applies a DOF shader to all taken photos, before sending them for further image processing. This DOF shader is vaguely based on real-life optics properties, and because of that, the distance of the focus point affects the look of the image. Fixed-point cameras, or cameras with turned-off autofocus, have their focus point about 0.66 blocks away - good enough to take a selfie or a portrait, not good for landscape photos. Autofocus makes the camera use the centre of the taken image as the focus point. Autofocus is controlled using the "Autofocus Toggle" keybind (by default '*').
 
-|Without AF| With AF|
-|----------|--------|
 |![Blurry Jungle Photo](https://i.ibb.co/xvKNgDb/image.png)|![Sharp Jungle Photo](https://i.ibb.co/4wC0sm32/image.png)|
+|----------|--------|
+|Without AF| With AF|
 
 ### Flash 
 All currently added cameras have the ability to make a flash when taking a photo. This light is purely client-side, so similar to dynamic lights in other mods, it does not affect the world in any way, just the rendering. Flash is controlled using the "Flash Toggle" keybind (by default '9' on numeric keyboard).
@@ -124,12 +124,26 @@ The final crafting recipe in the mod is the tripod.
 Upon ejection, photos take some time to fully develop. The photo will gradually shift from solid blue through darker blue with visible image outlines to a full clear image. This by default takes 1200 ticks (so a minute).
 
 
+|![+0s](https://i.postimg.cc/J0c4Fbwj/dev1.png)|![+14s](https://i.postimg.cc/VvBLhjyq/dev2.png)|![+25s](https://i.postimg.cc/VvBLhjyJ/dev3.png)|![+38s](https://i.postimg.cc/T1qYsr8F/dev4.png)|![+53s](https://i.postimg.cc/fyjTPx42/dev6.png)|![+60s](https://i.postimg.cc/3NCJqgMt/dev7.png)|
+|-|-|-|-|-|-|
+|+0s|+14s|+25s|+38s|+53s|+60s|
+
 
 During the earliest moments (by default first 400 ticks), it is important to shield the developing photo from the sunlight, otherwise the image can get damaged - solarized, resulting in a bright white appearance. Solarization can happen, when holding the developing photo in your hands, during the day and clear weather with no blocks above your head - basically, whenever Vanilla monsters can burn from the sunlight.
 
+|![Solarized Photo](https://i.postimg.cc/d3mtf8M9/solarized1.png)|![More Solarized Photo](https://i.postimg.cc/BbcQzxWc/solarized2.png)|
+|----------|--------|
+|Solarized Photo|More Solarized Photo|
+
 You can see your photo either directly in your hands or by using the item to open the UI screen to inspect it. Photos can also be placed on solid walls into a 5x5 grid.
 
+![5x5 photo wall](https://i.postimg.cc/pLM3TgFR/photowall.png)
+
 Renaming the photo item on an anvil makes the name of the item appear on the chin of the photo - similar to how people write on real Polaroid photos.
+
+|![Photo with "23/07/2026" written on the chin](https://i.postimg.cc/t4G8TLxC/marker.png)|
+|-|
+|Photo with the name "23/07/2026"|
 
 ## Tripod
 
@@ -138,8 +152,6 @@ Since not everyone always has friends nearby to take a photo and not everyone li
 Specifically, right-clicking on the front part of the camera without crouching serves as an immediate trigger for the camera, basically the same thing as when you use the camera directly in your hands. Right-clicking while crouching starts the 10-second timer. The camera naturally shoots with the settings you set it to before shooting and acts the same way as when shooting normally - so keep in mind that double exposure does turn off after ejecting the photo. However, camera can take a photo only when there is no ejected photo. After taking a photo, the ejected photo appears in the ejection slot. You have to pick it up first by right-clicking on the camera, before you can take another photo.
 
 Lastly, a camera on a tripod can be controlled using a redstone signal, specifically the rising edge of the signal.
-
-
 
 
 # Configuration
