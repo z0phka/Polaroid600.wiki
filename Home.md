@@ -65,12 +65,17 @@ The selfie mirror that some cameras have gives a real-time preview of what the c
 ### Cameras
 The crafting recipe complexity of the cameras generally rises with the functions they offer, with the simplest one being the Polaroid 635. However, the key materials pretty much all cameras use are Resin Bricks, Spyglass, Glass Pane, Copper Ingot, Redstone Lamp and Stone Button.
 
-| | |
-|-|-|
 |![Polaroid 635 Crafting Recipe](https://i.postimg.cc/9fh0zhR8/635-recipe.png)|![Polaroid 660 Crafting Recipe](https://i.postimg.cc/s2rx1rQm/660-recipe.png)|
-|![Polaroid Now Crafting Recipe](https://i.postimg.cc/q7TqgThj/now-recipe.png)|![Polaroid Go Crafting Recipe](https://i.postimg.cc/GpCt9C8M/go-recipe.png)|
-|![Polaroid Spectra Crafting Recipe](https://i.postimg.cc/cJSC6Sgk/spectra-recipe.png)| |
+|-|-|
+|Polaroid 635|Polaroid 660 AF|
 
+|![Polaroid Now Crafting Recipe](https://i.postimg.cc/q7TqgThj/now-recipe.png)|![Polaroid Go Crafting Recipe](https://i.postimg.cc/GpCt9C8M/go-recipe.png)|
+|-|-|
+|Polaroid Now|Polaroid Go|
+
+|![Polaroid Spectra Crafting Recipe](https://i.postimg.cc/cJSC6Sgk/spectra-recipe.png)|
+|-|
+|Polaroid Spectra|
 
 ### Film
 Prismarine crystals act as an analogue to silver halide crystals in real life, so they are an integral part of all film crafting recipes. The first required component is the light-sensitive layers. There are 4 types of light-sensitive layers: the red, green or blue light-sensitive layers, which are needed for colour film and the all-light-sensitive layer, which is required for monochromatic film, like black-and-white film.
@@ -95,7 +100,7 @@ The other main film component is the reagent pod, which again comes in color and
 |-|-|
 |B&W Reagent|Color Reagent|
 
-By combining them with a glass pane and potentially other items, you get different film types. Specifically, while the color negative and color reagent and B&W negative and B&W reagent pairs give the obvious color and B&W film, combining B&W negative with colour reagent gives you blue film. By adding yellow or red dye into the recipe, you can get green and purple films.
+By combining them with a glass pane and potentially other items, you get different film types. Specifically, while the color negative and color reagent and B&W negative and B&W reagent pairs give the obvious color and B&W film, combining B&W negative with colour reagent gives you blue film. By adding yellow or red dye into the recipe, you can get green and purple films. The film can then be inserted into a cartridge.
 
 |![B&W Film Recipe](https://i.postimg.cc/qqnw2Fd4/bw-film.png)|![Color Film Recipe](https://i.postimg.cc/KjLftWyF/color-film.png)|
 |-|-|
@@ -105,14 +110,20 @@ By combining them with a glass pane and potentially other items, you get differe
 |-|-|
 |Blue Film|Green Film|
 
-|![Purple Film Recipe](https://i.postimg.cc/d3d6GfKc/purple-film.png)|
+|![Purple Film Recipe](https://i.postimg.cc/d3d6GfKc/purple-film.png)|![Catridge Recipe](https://i.postimg.cc/4ytPp0RD/cartridge.png)|
+|-|-|
+|Purple Film|Film Cartridge|
+
+The final crafting recipe in the mod is the tripod.
+
+|![Tripod Recipe](https://i.postimg.cc/FFV8CPdg/tripod.png)|
 |-|
-|Purple Film|
-
-
+|Camera Tripod|
 
 ## Photos
 Upon ejection, photos take some time to fully develop. The photo will gradually shift from solid blue through darker blue with visible image outlines to a full clear image. This by default takes 1200 ticks (so a minute).
+
+
 
 During the earliest moments (by default first 400 ticks), it is important to shield the developing photo from the sunlight, otherwise the image can get damaged - solarized, resulting in a bright white appearance. Solarization can happen, when holding the developing photo in your hands, during the day and clear weather with no blocks above your head - basically, whenever Vanilla monsters can burn from the sunlight.
 
@@ -121,6 +132,15 @@ You can see your photo either directly in your hands or by using the item to ope
 Renaming the photo item on an anvil makes the name of the item appear on the chin of the photo - similar to how people write on real Polaroid photos.
 
 ## Tripod
+
+Since not everyone always has friends nearby to take a photo and not everyone likes classic selfies, there is also the camera tripod. Since it is an entity, by default it does not snap to the block grid of Minecraft, however, if you place it while crouching, it will snap to the grid similar to how armor stands do. And similar to armor stands, you can put cameras on them. Specifically, to put a camera on a tripod, hold the camera in your hand and right-click on the very top of the tripod. To take it down, right-click again, though this time, you have to click on the back of the camera, as clicking on the front of the camera has other functionality.
+
+Specifically, right-clicking on the front part of the camera without crouching serves as an immediate trigger for the camera, basically the same thing as when you use the camera directly in your hands. Right-clicking while crouching starts the 10-second timer. The camera naturally shoots with the settings you set it to before shooting and acts the same way as when shooting normally - so keep in mind that double exposure does turn off after ejecting the photo. However, camera can take a photo only when there is no ejected photo. After taking a photo, the ejected photo appears in the ejection slot. You have to pick it up first by right-clicking on the camera, before you can take another photo.
+
+Lastly, a camera on a tripod can be controlled using a redstone signal, specifically the rising edge of the signal.
+
+
+
 
 # Configuration
 This section of the wiki is aimed at the people who configure or troubleshoot the mod.
