@@ -100,7 +100,7 @@ The other main film component is the reagent pod, which again comes in color and
 |-|-|
 |B&W Reagent|Color Reagent|
 
-By combining them with a glass pane and potentially other items, you get different film types. Specifically, while the color negative and color reagent and B&W negative and B&W reagent pairs give the obvious color and B&W film, combining B&W negative with colour reagent gives you blue film. By adding yellow or red dye into the recipe, you can get green and purple films. The film can then be inserted into a cartridge.
+By combining them with a glass pane and potentially other items, you get different film types. Specifically, while the color negative and color reagent and B&W negative and B&W reagent pairs give the obvious color and B&W film, combining color negative with B&W reagent gives you blue film. By adding yellow or red dye into the recipe, you can get green and purple films. The film can then be inserted into a cartridge.
 
 |![B&W Film Recipe](https://i.postimg.cc/qqnw2Fd4/bw-film.png)|![Color Film Recipe](https://i.postimg.cc/KjLftWyF/color-film.png)|
 |-|-|
