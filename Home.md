@@ -1,6 +1,6 @@
 This wiki serves as the guide for using and configuring the Polaroid600 mod. The current version of the wiki was made for the 26.2-1.0.0 of the mod.
 
-# Using
+# Usage
 This section of the wiki is aimed at players of the mod.
 
 ## Cameras
@@ -30,7 +30,7 @@ You can increase or decrease the brightness of the photos using the exposure adj
 
 |-4|-2|0|2|4|
 |--|--|-|-|-|
-|![Sun with exposure -4](https://i.ibb.co/bMs7ctJ4/s-4.png)|![Sun with exposure -2](https://i.ibb.co/b5YtDFTK/s-2.png)|![Sun with exposure 0](https://i.ibb.co/k6c1tL8y/s0.png)|![Sun with exposure 2](https://i.ibb.co/pvP1mH7n/s2.png)|![Sun with exposure 4](https://i.ibb.co/Rk9ZKmsJ/s4.png)|
+|![Sun with exposure -4](https://i.ibb.co/bMs7ctJ4/s-4.png)|![Sun with exposure -2](https://i.ibb.co/b5YtDFTK/s-2.png)|![Sun with exposure 0](https://i.postimg.cc/cHZ7Bwps/s0.png)|![Sun with exposure 2](https://i.ibb.co/pvP1mH7n/s2.png)|![Sun with exposure 4](https://i.ibb.co/Rk9ZKmsJ/s4.png)|
 |![Villager with exposure -4](https://i.ibb.co/Dg5pynkx/v-4.png)|![Villager with exposure -2](https://i.ibb.co/cSQwg56T/v-2.png)|![Villager with exposure 0](https://i.ibb.co/4wNWfWyY/v0.png)|![Villager with exposure 2](https://i.ibb.co/5gzVRyPr/v2.png)|![Villager with exposure 4](https://i.ibb.co/0V8Js5Q5/v4.png)|
 |![Cave with exposure -4](https://i.ibb.co/dsTCqs5C/c-4.png)|![Cave with exposure -2](https://i.ibb.co/8LFQBnSg/c-2.png)|![Cave with exposure 0](https://i.ibb.co/7tG35BbW/c0.png)|![Cave with exposure 2](https://i.ibb.co/84Th3hCN/c2.png)|![Cave with exposure 4](https://i.ibb.co/8gMFJn1Z/c4.png)|
 
@@ -41,8 +41,18 @@ Double exposure allows you to blend two different images on one photo. This is d
 ![Double Exposure Example](https://i.ibb.co/tVtjcdd/image.png)
 
 ### Selfie Mode
+By pressing the selfie mode keybind (by default 'R'), you can enter the selfie mode, which (naturally) means the player character points the camera at themselves at roughly an arm's length (0.625 blocks).
+
+![Selfie mode in the first person](https://i.postimg.cc/fy86NwcR/selfie.png)
+
+|![Selfie on 1200 film format](https://i.postimg.cc/nLnYvvbs/selfie1200.png)|![Selfie on 1200 film format](https://i.postimg.cc/TPQjQpf3/selfie600.png)|
+|-|-|
+
 
 ### Selfie Mirror
+The selfie mirror that some cameras have gives a real-time preview of what the camera sees before you take a photo
+|![Selfie mirror on a camera in hand](https://i.postimg.cc/hGrFrbXf/selfiemirror.png)|![Selfie on Go film format](https://i.postimg.cc/25mRhXSh/selfiego.png)|
+|-|-|
 
 
 ## Crafting
