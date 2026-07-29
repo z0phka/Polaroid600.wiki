@@ -254,7 +254,7 @@ By default, the server config looks like this:
 This section allows you to modify the duration of the development time (`developmentTime`) and the time during which the photo can be solarized (`solarizationTime`). Setting these to 0 disables development and solarization, though for disabling solarization it is preferable to use `solarizationEnabled`. You can also alter the amount of solarization that gets ignored using `solarizationGraceAmount` - if the photo has been solarized for at most `solarizationGraceAmount` number of ticks, the photo is not affected.
 
 ### Camera
-Most of these are useful mainly for multiplayer servers. You can disable darkslides for all players no matter their creative mod using the `solarizationGraceAmount` config option. You can disable redstone interactions with the tripod using `redstone` and the camera cooldown after taking a photo using `cameraCooldown`. The most interesting option is `filmMode`, which was explained in the [Taking a Photo](Taking a Photo) section.
+Most of these are useful mainly for multiplayer servers. You can disable darkslides for all players no matter their creative mod using the `solarizationGraceAmount` config option. You can disable redstone interactions with the tripod using `redstone` and the camera cooldown after taking a photo using `cameraCooldown`. The most interesting option is `filmMode`, which was explained in the [Taking a Photo](https://github.com/z0phka/Polaroid600/wiki#taking-a-photo) section.
 
 ## Resource Packs/Data Packs
 
