@@ -412,15 +412,15 @@ The mod is generally compatible with most mods, but as was written in previous q
 The main source of incompatibility comes with the selfie mirror, which, presumably due to async culling or some other async feature, causes the world to randomly flicker. Hence, the simple solution is disabling the selfie mirror feature when using Sodium. The rest of the mod should work fine.
 
 ### Iris
-Since Iris requires Sodium, the selfie mirror issues also apply (though even to a larger degree as it comes with its own selfie mirror issues in the case of some shader packs). Iris, by using its own shader pipeline, also overrides my DOF effects, so no DOF effects are applied by the mod, only the other post-processing effects, so all cameras shoot the same when it comes to focus. Other restrictions depend on chosen shader packs. This table does not give any guarantees, but shows my results with testing some shader packs:
+Since Iris requires Sodium, the selfie mirror issues also apply (though even to a larger degree as it comes with its own selfie mirror issues in the case of some shader packs). Iris, by using its own shader pipeline, also overrides my DOF effects, so no DOF effects are applied by the mod, only the other post-processing effects. Because of that all cameras shoot the same when it comes to focus. Other restrictions depend on chosen shader packs. This table does not give any guarantees, but shows my results with testing some shader packs:
 
 |Name|Working|Notes|
 |-|-|-|
 |BSL Shaders|Yes| |
-|Bliss Shaders|Partially|The pacifier and solarization overlays are rendered as solid, so you can not see the photo until it is developed nor when it is solarized, slight flicker when taking a photo|
+|Bliss Shaders|Partially|The opacifier and solarization overlays are rendered as solid, so you can not see the photo until it is developed nor when it is solarized, slight flicker when taking a photo|
 |Complementary Reimagined|Yes| |
 |MakeUp - UltraFast|Almost Yes| Taking a photo slightly pollutes the previous frames buffer, causing a slight graphical glitch|
-|Photon Shaders|Partially|The pacifier and solarization overlays are rendered as solid, so you can not see the photo until it is developed nor when it is solarized, slight flicker when taking a photo|
+|Photon Shaders|Partially|The opacifier and solarization overlays are rendered as solid, so you can not see the photo until it is developed nor when it is solarized, slight flicker when taking a photo|
 
 ## Planned Features
 Currently planned features include:
