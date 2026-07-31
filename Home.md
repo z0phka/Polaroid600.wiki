@@ -47,7 +47,7 @@ Double exposure allows you to blend two different images on one photo. This is d
 ![Double Exposure Example](https://i.ibb.co/tVtjcdd/image.png)
 
 ### Selfie Mode
-By pressing the selfie mode keybind (by default 'R'), you can enter the selfie mode, which (naturally) means the player character points the camera at themselves at roughly an arm's length (0.625 blocks).
+By pressing the selfie mode keybind (by default 'R'), you can enter selfie mode, which (naturally) means the player character points the camera at themselves at roughly an arm's length (0.625 blocks).
 
 ![Selfie mode in the first person](https://i.postimg.cc/fy86NwcR/selfie.png)
 
@@ -129,7 +129,7 @@ Upon ejection, photos take some time to fully develop. The photo will gradually 
 |+0s|+14s|+25s|+38s|+53s|+60s|
 
 
-During the earliest moments (by default first 400 ticks), it is important to shield the developing photo from the sunlight, otherwise the image can get damaged - solarized, resulting in a bright white appearance. Solarization can happen, when holding the developing photo in your hands, during the day and clear weather with no blocks above your head - basically, whenever Vanilla monsters can burn from the sunlight.
+During the earliest moments (by default first 400 ticks), it is important to shield the developing photo from the sunlight, otherwise the image can get damaged - solarized, resulting in a bright white appearance. Solarization can happen when holding the developing photo in your hands, during the day and clear weather with no blocks above your head - basically, whenever Vanilla monsters can burn from the sunlight.
 
 |![Solarized Photo](https://i.postimg.cc/d3mtf8M9/solarized1.png)|![More Solarized Photo](https://i.postimg.cc/BbcQzxWc/solarized2.png)|
 |----------|--------|
@@ -217,7 +217,7 @@ Similar to the selfie mirrors, some shaders might have issues with the blue and 
 Darkslides might be somewhat annoying in the creative mod by cluttering the creative mode tab or your inventory, so for this reason you can disable them by `darkslidesInCreativeTab` and `darkslidesInCreativeMode`. The reason why `darkslidesInCreativeMode` is in the client config is the fact that Mojang considers creative mode to be a sort of more trusted level, so creative mode inventory changes are decided on the client side.
 
 ### Flash
-The camera flash is the one feature with an explicit patch for Sodium and Iris right in the mod. Still, some other mods could have an issue with it, os for that reason, you can disable the flash feature using `flashEnabled`. You can also customise the brightness of the flash at the position of the camera and the range it reaches using `flashStrength` and `flashRange`, though keep in mind that, unlike vanilla Minecraft lighting, the flash uses the inverse-square law.
+The camera flash is the one feature with an explicit patch for Sodium and Iris right in the mod. Still, some other mods could have an issue with it, so for that reason, you can disable the flash feature using `flashEnabled`. You can also customise the brightness of the flash at the position of the camera and the range it reaches using `flashStrength` and `flashRange`, though keep in mind that, unlike vanilla Minecraft lighting, the flash uses the inverse-square law.
 
 ## Server Config
 By default, the server config looks like this:
@@ -262,7 +262,7 @@ Most of these are useful mainly for multiplayer servers. You can disable darksli
 The mod is technically data-driven, and you can use resource packs to alter the camera effects and data packs to alter the darkslides. This section serves as an example or quick showcase of how these work - it is not a full guide.
 
 ### Film Effects
-Film effects are described using .json files in resource packs, specifically in `assets/polaroid600/film/`. The json file names in this directory correspond to the identifiers of the film items - for example `film_600` for the color film. Here is what `film_600.json` looks like:
+Film effects are described using .json files in resource packs, specifically in `assets/polaroid600/film/`. The json file names in this directory correspond to the identifiers of the film items - for example, `film_600` for the color film. Here is what `film_600.json` looks like:
 
 ```json
 {
@@ -412,7 +412,7 @@ The mod is generally compatible with most mods, but as was written in previous q
 The main source of incompatibility comes with the selfie mirror, which, presumably due to async culling or some other async feature, causes the world to randomly flicker. Hence, the simple solution is disabling the selfie mirror feature when using Sodium. The rest of the mod should work fine.
 
 ### Iris
-Since Iris requires Sodium, the selfie mirror issues also apply (though even to a larger degree as it comes with its own selfie mirror issues in the case of some shader packs). Iris, by using its own shader pipeline, also overrides my DOF effects, so no DOF effects are applied by the mod, only the other post-processing effects. Because of that all cameras shoot the same when it comes to focus. Other restrictions depend on chosen shader packs. This table does not give any guarantees, but shows my results with testing some shader packs:
+Since Iris requires Sodium, the selfie mirror issues also apply (though even to a larger degree as it comes with its own selfie mirror issues in the case of some shader packs). Iris, by using its own shader pipeline, also overrides my DOF effects, so no DOF effects are applied by the mod, only the other post-processing effects. Because of that, all cameras shoot the same when it comes to focus. Other restrictions depend on chosen shader packs. This table does not give any guarantees, but shows my results with testing some shader packs:
 
 |Name|Working|Notes|
 |-|-|-|
